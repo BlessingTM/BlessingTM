@@ -1,16 +1,23 @@
-## Hi there 👋
+# Blessing Mashonga
 
-<!--
-**BlessingTM/BlessingTM** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Business Administration graduate, currently developing skills in Data Analytics, SQL, and Business Intelligence.
 
-Here are some ideas to get you started:
+## Skills
+- SQL (SQLite)
+- Excel
+- Tableau
+- Data Cleaning
+- Data Analysis
+- Business Intelligence
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+### E-commerce Delivery Performance Analysis
+SQL project analyzing delivery efficiency and late deliveries using the Olist dataset.
+
+Technologies used:
+- SQL
+- SQLite
+
+Repository:
+ecommerce-delivery-sql-analysis
